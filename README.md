@@ -12,8 +12,8 @@
   </p>
 
   <p align="center">
-    <a href="https://linkedin.com/in/SENIN_LINKEDIN_KULLANICI_ADIN"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-    <a href="mailto:SENIN_MAIL_ADRESIN"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+    <a href="https://linkedin.com/in/https://www.linkedin.com/in/helen-akta%C5%9F-48005622b/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+    <a href="mailto:https://mail.google.com/mail/u/0/#inbox"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   </p>
 
 </div>
